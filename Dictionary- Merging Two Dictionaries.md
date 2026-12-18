@@ -11,8 +11,18 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+dict1 = {'a': 1, 'b': 2, 'c': 3}
+dict2 = {'d': 4, 'e': 5, 'f': 6}
+
+def merge():
+    dict3 = {**dict1, **dict2}
+    print(dict3)
+
+merge()
+
 
 ## Output
+<img width="572" height="89" alt="image" src="https://github.com/user-attachments/assets/7a54dda0-158c-4bf5-8f62-65c359c1ec9d" />
 
 ## Result
+Thus, To write a Python program that merges two dictionaries and combines their key-value pairs is done.
